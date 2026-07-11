@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake Game</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="body">
+
+    <!-- Left Side -->
+    <div class="left-panel">
+
+        <h1>SNAKE GAME</h1>
+
+        <p>
+            Eat the food, grow your snake and beat your highest score.
+        </p>
+
+    </div>
+
+    <!-- Center -->
+    <div class="game-section">
+
+        <div class="board"></div>
+
+        <!-- Mobile Controls -->
+        <div class="mobile-controls">
+
+            <button id="upBtn">▲</button>
+
+            <div class="middle-btn">
+
+                <button id="leftBtn">◀</button>
+
+                <button id="rightBtn">▶</button>
+
+            </div>
+
+            <button id="downBtn">▼</button>
+
+        </div>
+
+    </div>
+
+    <!-- Right Side -->
+    <div class="right-panel">
+
+        <div id="scorebox" class="scorebox">
+            Score : 0
+        </div>
+
+        <div id="hiscorebox" class="hiscorebox">
+            High Score : 0
+        </div>
+
+        <div class="buttons">
+
+            <button id="startBtn">
+                ▶ Start
+            </button>
+
+            <button id="pauseBtn">
+                ⏸ Pause
+            </button>
+
+            <button id="continueBtn">
+                ▶ Continue
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- Game Over Popup -->
+
+<div id="gameOverPopup" class="popup">
+
+    <div class="popup-content">
+
+        <h2>💀 Game Over</h2>
+
+        <p id="finalScore">Score : 0</p>
+
+        <button id="playAgainBtn">
+
+            ▶ Play Again
+
+        </button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
